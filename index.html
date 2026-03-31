@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew & Bean — Premium Artisan Coffee</title>
+  <meta name="description" content="Brew & Bean serves handcrafted premium coffee sourced from the world's finest farms. Visit us for an unforgettable coffee experience." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ————— NAVBAR ————— -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">☕</span> Brew <span class="logo-amp">&</span> Bean
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ————— HERO ————— -->
+  <header class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="hero-particles"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle reveal">— Since 2012 —</p>
+      <h1 class="hero-title reveal">
+        Life Begins After <br /><span class="highlight">Coffee</span>
+      </h1>
+      <p class="hero-desc reveal">
+        Hand-roasted, single-origin beans crafted into the perfect cup.<br />
+        Every sip tells a story of passion, patience, and precision.
+      </p>
+      <div class="hero-btns reveal">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#about" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- ————— ABOUT ————— -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image reveal-left">
+          <img src="images/about.png" alt="Inside our cozy coffee shop" loading="lazy" />
+          <div class="about-badge">
+            <span class="badge-number">13+</span>
+            <span class="badge-text">Years of Brewing</span>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title">Crafted With <span class="highlight">Passion</span></h2>
+          <p>
+            Born from a love of rich aromas and community, Brew & Bean started as a
+            tiny roastery in 2012. Today, we source our beans directly from farms in
+            Ethiopia, Colombia, and Guatemala — always ethical, always fresh.
+          </p>
+          <p>
+            Every cup is roasted in small batches to bring out nuanced tasting notes.
+            From the first sip to the last, you'll taste the difference dedication makes.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Bean Varieties</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="12">0</span><span class="stat-suffix">K</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="8">0</span>
+              <span class="stat-label">Awards Won</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ————— MENU ————— -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Menu</span>
+        <h2 class="section-title">Signature <span class="highlight">Drinks</span></h2>
+        <p class="section-desc">From classic espresso to seasonal specialties — find your perfect cup.</p>
+      </div>
+
+      <div class="menu-filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="hot">Hot</button>
+        <button class="filter-btn" data-filter="cold">Cold</button>
+        <button class="filter-btn" data-filter="specialty">Specialty</button>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card reveal-up" data-category="hot">
+          <div class="card-image">
+            <img src="images/menu.png" alt="Espresso" loading="lazy" />
+            <div class="card-badge">Popular</div>
+          </div>
+          <div class="card-body">
+            <h3>Classic Espresso</h3>
+            <p>Rich, full-bodied shot with a velvety crema — the purest coffee experience.</p>
+            <div class="card-footer">
+              <span class="price">$3.50</span>
+              <button class="card-btn" aria-label="Add to order">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-category="hot">
+          <div class="card-image">
+            <img src="images/menu.png" alt="Cappuccino" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Cappuccino</h3>
+            <p>Silky steamed milk layered over a bold espresso, topped with micro-foam art.</p>
+            <div class="card-footer">
+              <span class="price">$4.75</span>
+              <button class="card-btn" aria-label="Add to order">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-category="cold">
+          <div class="card-image">
+            <img src="images/menu.png" alt="Iced Latte" loading="lazy" />
+            <div class="card-badge hot">New</div>
+          </div>
+          <div class="card-body">
+            <h3>Iced Caramel Latte</h3>
+            <p>Smooth cold espresso with house-made caramel syrup and oat milk over ice.</p>
+            <div class="card-footer">
+              <span class="price">$5.25</span>
+              <button class="card-btn" aria-label="Add to order">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-category="specialty">
+          <div class="card-image">
+            <img src="images/menu.png" alt="Mocha Frappe" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Mocha Frappé</h3>
+            <p>Belgian chocolate blended with espresso and topped with whipped cream.</p>
+            <div class="card-footer">
+              <span class="price">$5.95</span>
+              <button class="card-btn" aria-label="Add to order">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-category="cold">
+          <div class="card-image">
+            <img src="images/menu.png" alt="Cold Brew" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Cold Brew</h3>
+            <p>24-hour steeped, low-acid, incredibly smooth — served with a citrus twist.</p>
+            <div class="card-footer">
+              <span class="price">$4.50</span>
+              <button class="card-btn" aria-label="Add to order">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal-up" data-category="specialty">
+          <div class="card-image">
+            <img src="images/menu.png" alt="Lavender Honey Latte" loading="lazy" />
+            <div class="card-badge">Chef's Pick</div>
+          </div>
+          <div class="card-body">
+            <h3>Lavender Honey Latte</h3>
+            <p>Floral lavender infusion with raw honey and steamed milk — a dreamy cup.</p>
+            <div class="card-footer">
+              <span class="price">$5.50</span>
+              <button class="card-btn" aria-label="Add to order">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ————— GALLERY ————— -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Gallery</span>
+        <h2 class="section-title">Moments at <span class="highlight">Brew & Bean</span></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--wide reveal-up">
+          <img src="images/hero.png" alt="Coffee beans and brewing" loading="lazy" />
+          <div class="gallery-overlay"><span>Bean Selection</span></div>
+        </div>
+        <div class="gallery-item reveal-up">
+          <img src="images/about.png" alt="Our coffee shop interior" loading="lazy" />
+          <div class="gallery-overlay"><span>Shop Interior</span></div>
+        </div>
+        <div class="gallery-item reveal-up">
+          <img src="images/menu.png" alt="Latte art" loading="lazy" />
+          <div class="gallery-overlay"><span>Latte Art</span></div>
+        </div>
+        <div class="gallery-item reveal-up">
+          <img src="images/hero.png" alt="Fresh roasted coffee" loading="lazy" />
+          <div class="gallery-overlay"><span>Fresh Roast</span></div>
+        </div>
+        <div class="gallery-item gallery-item--tall reveal-up">
+          <img src="images/about.png" alt="Cozy evening at the shop" loading="lazy" />
+          <div class="gallery-overlay"><span>Evening Vibes</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ————— TESTIMONIALS ————— -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our <span class="highlight">Guests Say</span></h2>
+      </div>
+      <div class="testimonial-slider" id="testimonial-slider">
+        <div class="testimonial-track" id="testimonial-track">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"The best coffee I've ever had — period. The lavender honey latte changed my life. I visit every single day."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SA</div>
+              <div>
+                <strong>Sarah Anderson</strong>
+                <span>Regular Customer</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"The atmosphere is incredibly cozy and inviting. It feels like my second home. Their cold brew is unmatched."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">MK</div>
+              <div>
+                <strong>Michael Kim</strong>
+                <span>Coffee Blogger</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"From the beans to the baristas, everything is top-notch. This is what real craft coffee looks and tastes like."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">EP</div>
+              <div>
+                <strong>Emma Patel</strong>
+                <span>Food Critic</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="slider-prev" aria-label="Previous testimonial">❮</button>
+          <div class="slider-dots" id="slider-dots"></div>
+          <button class="slider-btn" id="slider-next" aria-label="Next testimonial">❯</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ————— CONTACT / CTA ————— -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Visit <span class="highlight">Us Today</span></h2>
+          <p>Step inside and let the aroma take over. We'd love to serve you your next favourite cup.</p>
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div>
+                <strong>Address</strong>
+                <span>123 Roast Avenue, Beanville, CA 90210</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <div>
+                <strong>Phone</strong>
+                <span>+1 (555) 234-5678</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🕐</div>
+              <div>
+                <strong>Hours</strong>
+                <span>Mon — Fri: 7 AM – 9 PM &nbsp;|&nbsp; Sat — Sun: 8 AM – 10 PM</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">✉️</div>
+              <div>
+                <strong>Email</strong>
+                <span>hello@brewandbean.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper reveal-right">
+          <form class="contact-form" id="contact-form">
+            <h3>Reserve a Table</h3>
+            <div class="form-group">
+              <input type="text" id="form-name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <input type="email" id="form-email" placeholder="Your Email" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="date" id="form-date" required />
+              </div>
+              <div class="form-group">
+                <input type="time" id="form-time" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <textarea id="form-message" rows="4" placeholder="Special requests..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit">Book Now</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ————— FOOTER ————— -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo"><span class="logo-icon">☕</span> Brew <span class="logo-amp">&</span> Bean</a>
+          <p>Handcrafted coffee, sourced ethically, brewed with love.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram" class="social-link">IG</a>
+            <a href="#" aria-label="Twitter" class="social-link">X</a>
+            <a href="#" aria-label="Facebook" class="social-link">FB</a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Get the latest updates and special offers.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Your email" required />
+            <button type="submit" class="btn btn-primary">→</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Brew & Bean. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
